@@ -1,0 +1,1333 @@
+[
+  {
+    "time": "00 23 14 23",
+    "speaker": "CC",
+    "text": "Okay. From Jodrell Bank, England, via AP: Britain's big Jodrell Bank radio telescope stopped receiving signals from the Soviet Union's unmanned Moon shot at 5:49 EDT today. A spokesman said that it appeared the Luna 15 space ship \"had gone beyond the Moon.\" Another Quote: \"We don't think it has landed,\" said a spokesman for Sir Bernard Lovell, Director of the Observatory. Washington UPI: Vice President Spiro T. Agnew has called for putting a man on Mars by the year 2000, but Democratic leaders replied that priority must go to needs on Earth. Agnew, ranking government official at the Apollo 11 blastoff Wednesday, apparently was speaking for himself and not necessarily for the Nixon administration when he said, \"We should, in my judgment, put a man on Mars by the end of this century.\" Laredo, Texas, AP: Immigration officials in Nuevo Laredo announced Wednesday that hippies will be refused tourist cards to enter Mexico unless they take a bath and get haircuts. Huberto Cazaras, Chief of Mexican Immigration in Nuevo Laredo, said authorities in Mexico City, Acapulco, and other popular tourist spots have registered complaints about the hippies. By United Press International: Initial reaction to President Nixon's granting of a holiday Monday to Federal employees so they can observe a national day of participation in the Apollo 11 Moon landing mission mostly was one of surprise. Rodney Bidner, Associated Press, London AP: Europe is Moon struck by the Apollo 11 mission. Newspapers throughout the continent fill their pages with pictures of the Saturn V rocket blasting off to forge Earth's first link with its natural satellite. And the headline writers taxed their imagination for words to hail the feat. \"The greatest adventure in the history of humanity has started,\" declared the French newspaper Le Figaro, which devoted four pages to reports from Cape Kennedy and diagrams of the mission. The tabloid Paris Jour proclaimed, \"The whole word tells them bravo.\" The Communists daily L'Humanite led with the launch picture and devoted its entire back page to an enthusiastic Moon report describing the countdown and launch, the astronauts' wives and families, and backgrounding lunar activities. Hempstead, New York: Joe Namath officially reported to the New York Jets training camp at Hofstra University Wednesday following a closed door meeting with his teammates over his differences with pro football Commissioner Peter Rozelle. London UPI: The House of Lords was assured Wednesday that a midget American submarine would not \"damage or assault\" the Loch Ness monster. Lord Nomay said he wanted to be sure anyone operating a submarine in the Loch \"would not subject any creatures that might inhabit it to damage or assault.\" He asked that the submarine's plan to take a tissue sample with a retrievable dart from any monster it finds can be done without damage and disturbance. He was told it was impossible to say if the 1876 Cruelty to Animals Act would be violated unless and until the monster found. Over.",
+    "word_count": 494,
+    "stop_word_count": 179,
+    "occurrences": [
+      "bank",
+      "bank",
+      "receiving",
+      "shot",
+      "spokesman",
+      "ship",
+      "gone",
+      "quote",
+      "spokesman",
+      "sir",
+      "director",
+      "president",
+      "government",
+      "official",
+      "necessarily",
+      "judgment",
+      "refused",
+      "bath",
+      "popular",
+      "united",
+      "president",
+      "holiday",
+      "surprise",
+      "fill",
+      "rocket",
+      "taxed",
+      "imagination",
+      "words",
+      "hail",
+      "feat",
+      "adventure",
+      "humanity",
+      "word",
+      "daily",
+      "launch",
+      "enthusiastic",
+      "countdown",
+      "launch",
+      "university",
+      "differences",
+      "football",
+      "assured",
+      "damage",
+      "assault",
+      "monster",
+      "lord",
+      "damage",
+      "assault",
+      "plan",
+      "dart",
+      "monster",
+      "damage",
+      "disturbance",
+      "impossible",
+      "cruelty",
+      "monster",
+      "found"
+    ],
+    "occurrences_count": 57,
+    "anger-NRC-Emotion-Intensity-Lexicon-v1": 6.142,
+    "anger-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.3461,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1": 7.048,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.3971,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1": 2.056,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1158,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1": 7.491,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.4221,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 4.596,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.259,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1": 4.921,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.2773,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 3.595,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.2026,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 10.687,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.6021,
+    "combined_emotions": [
+      {
+        "emotion": "anger-surprise",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      },
+      {
+        "emotion": "disgust-surprise",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      },
+      {
+        "emotion": "fear-surprise",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      },
+      {
+        "emotion": "joy-surprise",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      },
+      {
+        "emotion": "sadness-surprise",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-anger",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-disgust",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-fear",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-joy",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-sadness",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-trust",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      },
+      {
+        "emotion": "trust-surprise",
+        "matched_words": [
+          {
+            "word": "surprise",
+            "score": 0.93,
+            "computed_value": 0.0524
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "01 11 38 55",
+    "speaker": "CC",
+    "text": "Apollo 11, Houston. If you see it, it should be coming up - appear to be coming up, through the clouds. McDonald reports that there's a break in the clouds that they're beaming this thing through. Over.",
+    "word_count": 36,
+    "stop_word_count": 20,
+    "occurrences": [
+      "coming",
+      "coming",
+      "clouds",
+      "break",
+      "clouds",
+      "beaming"
+    ],
+    "occurrences_count": 6,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1": 1.789,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.4472,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 1.094,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.2735,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1": 0.25,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0625,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 0.461,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1153,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-joy",
+        "matched_words": [
+          {
+            "word": "beaming",
+            "score": 0.938,
+            "computed_value": 0.2345
+          }
+        ]
+      },
+      {
+        "emotion": "disgust-joy",
+        "matched_words": [
+          {
+            "word": "beaming",
+            "score": 0.938,
+            "computed_value": 0.2345
+          }
+        ]
+      },
+      {
+        "emotion": "joy-anger",
+        "matched_words": [
+          {
+            "word": "beaming",
+            "score": 0.938,
+            "computed_value": 0.2345
+          }
+        ]
+      },
+      {
+        "emotion": "joy-anticipation",
+        "matched_words": [
+          {
+            "word": "beaming",
+            "score": 0.938,
+            "computed_value": 0.2345
+          }
+        ]
+      },
+      {
+        "emotion": "joy-disgust",
+        "matched_words": [
+          {
+            "word": "beaming",
+            "score": 0.938,
+            "computed_value": 0.2345
+          }
+        ]
+      },
+      {
+        "emotion": "joy-sadness",
+        "matched_words": [
+          {
+            "word": "beaming",
+            "score": 0.938,
+            "computed_value": 0.2345
+          }
+        ]
+      },
+      {
+        "emotion": "joy-surprise",
+        "matched_words": [
+          {
+            "word": "beaming",
+            "score": 0.938,
+            "computed_value": 0.2345
+          }
+        ]
+      },
+      {
+        "emotion": "joy-trust",
+        "matched_words": [
+          {
+            "word": "beaming",
+            "score": 0.938,
+            "computed_value": 0.2345
+          }
+        ]
+      },
+      {
+        "emotion": "sadness-joy",
+        "matched_words": [
+          {
+            "word": "beaming",
+            "score": 0.938,
+            "computed_value": 0.2345
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-joy",
+        "matched_words": [
+          {
+            "word": "beaming",
+            "score": 0.938,
+            "computed_value": 0.2345
+          }
+        ]
+      },
+      {
+        "emotion": "trust-joy",
+        "matched_words": [
+          {
+            "word": "beaming",
+            "score": 0.938,
+            "computed_value": 0.2345
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "02 07 46 59",
+    "speaker": "LMP",
+    "text": "The vehicle is surprisingly free of any debris floating around. It's very clean.",
+    "word_count": 13,
+    "stop_word_count": 6,
+    "occurrences": [
+      "surprisingly",
+      "free",
+      "debris",
+      "clean"
+    ],
+    "occurrences_count": 4,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1": 0.617,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.2332,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1": 0.43,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1625,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 0.804,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.3039,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 0.875,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.3307,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 0.484,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1829,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-surprise",
+        "matched_words": [
+          {
+            "word": "surprisingly",
+            "score": 0.875,
+            "computed_value": 0.3307
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-anticipation",
+        "matched_words": [
+          {
+            "word": "surprisingly",
+            "score": 0.875,
+            "computed_value": 0.3307
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-trust",
+        "matched_words": [
+          {
+            "word": "surprisingly",
+            "score": 0.875,
+            "computed_value": 0.3307
+          }
+        ]
+      },
+      {
+        "emotion": "trust-surprise",
+        "matched_words": [
+          {
+            "word": "surprisingly",
+            "score": 0.875,
+            "computed_value": 0.3307
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "03 06 50 57",
+    "speaker": "CMP",
+    "text": "I wouldn't be surprised.",
+    "word_count": 4,
+    "stop_word_count": 2,
+    "occurrences": [
+      "surprised"
+    ],
+    "occurrences_count": 1,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 0.867,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.6131,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-surprise",
+        "matched_words": [
+          {
+            "word": "surprised",
+            "score": 0.867,
+            "computed_value": 0.6131
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-anticipation",
+        "matched_words": [
+          {
+            "word": "surprised",
+            "score": 0.867,
+            "computed_value": 0.6131
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "03 10 52 26",
+    "speaker": "CMP",
+    "text": "All that procedure for P22 seemed to work very well. The only thing that was a little odd, is that there was some DAP thruster activity. I had pitch in ACCEL COMMAND, and roll and yaw in RATE COMMAND, and somehow, roll and yaw got excited and the DAP went into a flurry of thruster firing. We've noticed the same thing in the CMS, and just written it off as a CMS peculiarity.",
+    "word_count": 73,
+    "stop_word_count": 38,
+    "occurrences": [
+      "excited"
+    ],
+    "occurrences_count": 1,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1": 0.859,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1452,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 0.818,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1383,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 0.625,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1056,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 0.453,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0766,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-anger",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-disgust",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-fear",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-joy",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-sadness",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-surprise",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-trust",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-anticipation",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "trust-anticipation",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "04 12 40 10",
+    "speaker": "CC",
+    "text": "Columbia, this is Houston. Any joy on the LM that pass? Over.",
+    "word_count": 12,
+    "stop_word_count": 7,
+    "occurrences": [
+      "joy"
+    ],
+    "occurrences_count": 1,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 0.924,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.4132,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-joy",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.4132
+          }
+        ]
+      },
+      {
+        "emotion": "joy-anticipation",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.4132
+          }
+        ]
+      },
+      {
+        "emotion": "joy-surprise",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.4132
+          }
+        ]
+      },
+      {
+        "emotion": "joy-trust",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.4132
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-joy",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.4132
+          }
+        ]
+      },
+      {
+        "emotion": "trust-joy",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.4132
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "04 12 47 26",
+    "speaker": "CMP",
+    "text": "(COLUMBIA)          That's negative. I checked both locations, and no joy.",
+    "word_count": 10,
+    "stop_word_count": 4,
+    "occurrences": [
+      "negative",
+      "joy"
+    ],
+    "occurrences_count": 2,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 0.924,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.3772,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1": 0.5,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.2041,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-joy",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.3772
+          }
+        ]
+      },
+      {
+        "emotion": "joy-anticipation",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.3772
+          }
+        ]
+      },
+      {
+        "emotion": "joy-surprise",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.3772
+          }
+        ]
+      },
+      {
+        "emotion": "joy-trust",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.3772
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-joy",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.3772
+          }
+        ]
+      },
+      {
+        "emotion": "trust-joy",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.3772
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "04 14 16 23",
+    "speaker": "CDR",
+    "text": "(EVA)               That would be an honor.",
+    "word_count": 6,
+    "stop_word_count": 3,
+    "occurrences": [
+      "honor"
+    ],
+    "occurrences_count": 1,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 0.844,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.4873,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-trust",
+        "matched_words": [
+          {
+            "word": "honor",
+            "score": 0.844,
+            "computed_value": 0.4873
+          }
+        ]
+      },
+      {
+        "emotion": "trust-anticipation",
+        "matched_words": [
+          {
+            "word": "honor",
+            "score": 0.844,
+            "computed_value": 0.4873
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "04 14 17 44",
+    "speaker": "CDR",
+    "text": "(EVA)               Thank you, Mr. President. It's a great honor and privilege for us to be here representing not only the United States but men of peace of all nations, and with interest and a curiosity and a vision for the future. It's an honor for us to be able to participate here today.",
+    "word_count": 53,
+    "stop_word_count": 30,
+    "occurrences": [
+      "president",
+      "honor",
+      "privilege",
+      "representing",
+      "united",
+      "peace",
+      "curiosity",
+      "vision",
+      "honor"
+    ],
+    "occurrences_count": 9,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1": 2.016,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.4204,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 0.576,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1201,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 0.484,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1009,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 3.852,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.8032,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-trust",
+        "matched_words": [
+          {
+            "word": "honor",
+            "score": 0.844,
+            "computed_value": 0.176
+          }
+        ]
+      },
+      {
+        "emotion": "trust-anticipation",
+        "matched_words": [
+          {
+            "word": "honor",
+            "score": 0.844,
+            "computed_value": 0.176
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "04 14 47 18",
+    "speaker": "LMP",
+    "text": "(EVA)               It's very surprising, the very surprising lack of penetration of all four of the foot pads. I'd say if we were to try and determine just how far below the surface they would have penetrated, you'd measure maybe 3 inches, wouldn't you say, Neil?",
+    "word_count": 45,
+    "stop_word_count": 21,
+    "occurrences": [
+      "surprising",
+      "surprising",
+      "penetration",
+      "measure"
+    ],
+    "occurrences_count": 4,
+    "anger-NRC-Emotion-Intensity-Lexicon-v1": 0.422,
+    "anger-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0861,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1": 0.531,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1084,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 1.734,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.354,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 0.516,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1053,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-surprise",
+        "matched_words": [
+          {
+            "word": "surprising",
+            "score": 0.867,
+            "computed_value": 0.177
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-anticipation",
+        "matched_words": [
+          {
+            "word": "surprising",
+            "score": 0.867,
+            "computed_value": 0.177
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-trust",
+        "matched_words": [
+          {
+            "word": "surprising",
+            "score": 0.867,
+            "computed_value": 0.177
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "04 15 24 39",
+    "speaker": "CDR",
+    "text": "(EVA)    ...      that'd kill us. Just hold it right there. Okay. Let the pocket go.",
+    "word_count": 14,
+    "stop_word_count": 4,
+    "occurrences": [
+      "kill"
+    ],
+    "occurrences_count": 1,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1": 0.962,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.3042,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1": 0.797,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.252,
+    "combined_emotions": [
+      {
+        "emotion": "anger-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "disgust-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "fear-anger",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "fear-anticipation",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "fear-disgust",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "fear-joy",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "fear-sadness",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "fear-surprise",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "fear-trust",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "joy-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "sadness-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      },
+      {
+        "emotion": "trust-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.3042
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "05 10 10 36",
+    "speaker": "LMP",
+    "text": "Okay. I thrusted back - I thrusted back toward it a little bit, Charlie, and I'm now reading NOUN 83, plus four balls 4, minus four balls 8, and you want me to kill average D. Right?",
+    "word_count": 36,
+    "stop_word_count": 11,
+    "occurrences": [
+      "kill"
+    ],
+    "occurrences_count": 1,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1": 0.962,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1924,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1": 0.797,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1594,
+    "combined_emotions": [
+      {
+        "emotion": "anger-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "disgust-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "fear-anger",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "fear-anticipation",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "fear-disgust",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "fear-joy",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "fear-sadness",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "fear-surprise",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "fear-trust",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "joy-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "sadness-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      },
+      {
+        "emotion": "trust-fear",
+        "matched_words": [
+          {
+            "word": "kill",
+            "score": 0.962,
+            "computed_value": 0.1924
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "05 12 18 00",
+    "speaker": "CC",
+    "text": "You're probably interested in the comments your wives have made. Neil, Jan had said about yesterday's activities, \"The evening was unbelievably perfect. It is an honor and a privilege to share with my husband, the crew, the Manned Spacecraft Center, the American public, and all mankind; the magnificent experience of the beginning of lunar exploration.\" She was then asked if she considered the Moon landing the greatest moment in her life. She said \"No, that was the day we were married.\" And Mike, Pat said simply, \"It was fantastically marvelous.\" Buzz, Joan said - apparently couldn't quite believe the EVA on the Moon. She said, \"It was hard to think it was real until the men actually moved. After the Moon touchdown, I wept because I was so happy.\" But she added, \"The best part of the mission will be the splashdown.\"",
+    "word_count": 141,
+    "stop_word_count": 70,
+    "occurrences": [
+      "interested",
+      "perfect",
+      "honor",
+      "privilege",
+      "share",
+      "husband",
+      "crew",
+      "center",
+      "public",
+      "magnificent",
+      "experience",
+      "life",
+      "marvelous",
+      "real",
+      "happy"
+    ],
+    "occurrences_count": 15,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1": 2.351,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.279,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1": 0.078,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0093,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 4.879,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.579,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1": 0.114,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0135,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 1.008,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1196,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 5.195,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.6165,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-trust",
+        "matched_words": [
+          {
+            "word": "honor",
+            "score": 0.844,
+            "computed_value": 0.1002
+          }
+        ]
+      },
+      {
+        "emotion": "trust-anticipation",
+        "matched_words": [
+          {
+            "word": "honor",
+            "score": 0.844,
+            "computed_value": 0.1002
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "05 17 21 09",
+    "speaker": "CMP",
+    "text": "Houston, Apollo 11. Could you keep me honest on the lithium hydroxide changes? When do you have the next one scheduled for?",
+    "word_count": 22,
+    "stop_word_count": 10,
+    "occurrences": [
+      "honest"
+    ],
+    "occurrences_count": 1,
+    "anger-NRC-Emotion-Intensity-Lexicon-v1": 0.087,
+    "anger-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0251,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1": 0.055,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0159,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1": 0.047,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0136,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 0.303,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0875,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1": 0.062,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0179,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 0.844,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.2436,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-trust",
+        "matched_words": [
+          {
+            "word": "honest",
+            "score": 0.844,
+            "computed_value": 0.2436
+          }
+        ]
+      },
+      {
+        "emotion": "trust-anticipation",
+        "matched_words": [
+          {
+            "word": "honest",
+            "score": 0.844,
+            "computed_value": 0.2436
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "07 22 22 36",
+    "speaker": "CC",
+    "text": "Roger. Continuing with the Maroon Bugle. President Nixon surprised your wives with a phone call from San Francisco just before he boarded a plane to fly out to meet you. All of them were very touched by your television broadcast. Jan and Pat watched from Mission Control here. The launch of Intelsat from the Cape was postponed for the fourth time last night. The problem was said to be a malfunctioning nitrogen regulator in the second stage of Delta. A new attempt will be made to launch it tonight. The research submarine Ben Franklin, which is studying the Gulf Stream, set a record by drifting 24 hours from 10 to 100 feet above the ocean floor in 1300 feet of water off the Georgia coast. The mission is led by Jacques Picard. Wally Schirra has been elected to a 5 year term on the board of trustees of the Detroit Institute of Technology. He will serve on the Institute's development committee. Air Canada says it has accepted 2300 reservations for flights to the Moon in the past 5 days. It might be noted that more than 100 have been made by men for their mothers in law. And finally, it appears that rather than killing romantic songs about the Moon, you have inspired hundreds of song writers. Nashville, Tennessee, which probably houses the largest collection of recording companies and song publishers in the country, now reports it is being flooded by Moon songs. Some will make it. The song at the top of the best sellers list this week is, \"In the year 2525.\" Morning Bugle. Out.",
+    "word_count": 267,
+    "stop_word_count": 126,
+    "occurrences": [
+      "bugle",
+      "president",
+      "surprised",
+      "launch",
+      "problem",
+      "attempt",
+      "launch",
+      "ocean",
+      "board",
+      "institute",
+      "serve",
+      "committee",
+      "accepted",
+      "law",
+      "finally",
+      "killing",
+      "romantic",
+      "inspired",
+      "top",
+      "morning",
+      "bugle"
+    ],
+    "occurrences_count": 21,
+    "anger-NRC-Emotion-Intensity-Lexicon-v1": 0.893,
+    "anger-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0752,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1": 4.17,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.3512,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1": 0.125,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0105,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1": 1.172,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0987,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 2.049,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1726,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1": 1.25,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1053,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 1.57,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1322,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 5.165,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.435,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-surprise",
+        "matched_words": [
+          {
+            "word": "surprised",
+            "score": 0.867,
+            "computed_value": 0.073
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-anticipation",
+        "matched_words": [
+          {
+            "word": "surprised",
+            "score": 0.867,
+            "computed_value": 0.073
+          }
+        ]
+      }
+    ]
+  }
+]

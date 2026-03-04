@@ -1,0 +1,400 @@
+[
+  {
+    "time": "00 01 25 44",
+    "speaker": "LMP",
+    "text": "Sun is bright, isn't it? . . . It's a pretty nice camera, to tell you the truth.",
+    "word_count": 15,
+    "stop_word_count": 7,
+    "occurrences": [
+      "sun",
+      "pretty",
+      "truth"
+    ],
+    "occurrences_count": 3,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1": 0.859,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.3037,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 0.735,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.2599,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 0.172,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0608,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 1.649,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.583,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-trust",
+        "matched_words": [
+          {
+            "word": "truth",
+            "score": 0.844,
+            "computed_value": 0.2984
+          }
+        ]
+      },
+      {
+        "emotion": "trust-anticipation",
+        "matched_words": [
+          {
+            "word": "truth",
+            "score": 0.844,
+            "computed_value": 0.2984
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "03 10 52 25",
+    "speaker": "CMP",
+    "text": "All that procedure for P22 seemed to work very well. The only thing that was a little odd is that there was some DAP thruster activity. I had pitch in ACCEL COMMAND, and roll and yaw in RATE COMMAND, and somehow roll and yaw got excited, and DAP went into a flurry of thruster firing. We've noticed the same thing in the CMS and had just written it off as a CMS peculiarity.",
+    "word_count": 73,
+    "stop_word_count": 38,
+    "occurrences": [
+      "excited"
+    ],
+    "occurrences_count": 1,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1": 0.859,
+    "anticipation-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1452,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 0.818,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1383,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 0.625,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1056,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 0.453,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0766,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-anger",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-disgust",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-fear",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-joy",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-sadness",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-surprise",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "anticipation-trust",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-anticipation",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      },
+      {
+        "emotion": "trust-anticipation",
+        "matched_words": [
+          {
+            "word": "excited",
+            "score": 0.859,
+            "computed_value": 0.1452
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "03 12 09 46",
+    "speaker": "LMP",
+    "text": "Anybody for a barf bag?",
+    "word_count": 5,
+    "stop_word_count": 2,
+    "occurrences": [
+      "barf"
+    ],
+    "occurrences_count": 1,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1": 0.875,
+    "disgust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.5052,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-disgust",
+        "matched_words": [
+          {
+            "word": "barf",
+            "score": 0.875,
+            "computed_value": 0.5052
+          }
+        ]
+      },
+      {
+        "emotion": "disgust-anticipation",
+        "matched_words": [
+          {
+            "word": "barf",
+            "score": 0.875,
+            "computed_value": 0.5052
+          }
+        ]
+      },
+      {
+        "emotion": "disgust-trust",
+        "matched_words": [
+          {
+            "word": "barf",
+            "score": 0.875,
+            "computed_value": 0.5052
+          }
+        ]
+      },
+      {
+        "emotion": "trust-disgust",
+        "matched_words": [
+          {
+            "word": "barf",
+            "score": 0.875,
+            "computed_value": 0.5052
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "04 00 04 40",
+    "speaker": "CMP",
+    "text": "Okay, I wouldn't be surprised . . . . all over this goddam stuff.",
+    "word_count": 10,
+    "stop_word_count": 5,
+    "occurrences": [
+      "surprised"
+    ],
+    "occurrences_count": 1,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 0.867,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.3877,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-surprise",
+        "matched_words": [
+          {
+            "word": "surprised",
+            "score": 0.867,
+            "computed_value": 0.3877
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-anticipation",
+        "matched_words": [
+          {
+            "word": "surprised",
+            "score": 0.867,
+            "computed_value": 0.3877
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "04 03 42 23",
+    "speaker": "CMP",
+    "text": "I'm surprised they didn't update it by 3 or 4 minutes to, you know, make that DELTA-V be in the same position that they wanted.",
+    "word_count": 26,
+    "stop_word_count": 13,
+    "occurrences": [
+      "surprised"
+    ],
+    "occurrences_count": 1,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 0.867,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.2405,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-surprise",
+        "matched_words": [
+          {
+            "word": "surprised",
+            "score": 0.867,
+            "computed_value": 0.2405
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-anticipation",
+        "matched_words": [
+          {
+            "word": "surprised",
+            "score": 0.867,
+            "computed_value": 0.2405
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "05 11 04 25",
+    "speaker": "CMP",
+    "text": "Well, you know, - well, just looking at that one sample, it was - I'm surprised you didn't have a lot more dust. Now you saw dust during descent, I think, around 40 feet, something like that, 30 feet maybe.",
+    "word_count": 38,
+    "stop_word_count": 15,
+    "occurrences": [
+      "surprised",
+      "descent",
+      "like"
+    ],
+    "occurrences_count": 3,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1": 0.391,
+    "fear-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0815,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1": 0.377,
+    "sadness-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.0786,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1": 0.867,
+    "surprise-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1808,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1": 0.484,
+    "trust-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.1009,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-surprise",
+        "matched_words": [
+          {
+            "word": "surprised",
+            "score": 0.867,
+            "computed_value": 0.1808
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-anticipation",
+        "matched_words": [
+          {
+            "word": "surprised",
+            "score": 0.867,
+            "computed_value": 0.1808
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "time": "05 15 30 16",
+    "speaker": "CMP",
+    "text": "A thing of beauty is a joy forever.",
+    "word_count": 8,
+    "stop_word_count": 4,
+    "occurrences": [
+      "beauty",
+      "joy"
+    ],
+    "occurrences_count": 2,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1": 1.545,
+    "joy-NRC-Emotion-Intensity-Lexicon-v1_computed": 0.7725,
+    "combined_emotions": [
+      {
+        "emotion": "anticipation-joy",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.462
+          }
+        ]
+      },
+      {
+        "emotion": "joy-anticipation",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.462
+          }
+        ]
+      },
+      {
+        "emotion": "joy-surprise",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.462
+          }
+        ]
+      },
+      {
+        "emotion": "joy-trust",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.462
+          }
+        ]
+      },
+      {
+        "emotion": "surprise-joy",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.462
+          }
+        ]
+      },
+      {
+        "emotion": "trust-joy",
+        "matched_words": [
+          {
+            "word": "joy",
+            "score": 0.924,
+            "computed_value": 0.462
+          }
+        ]
+      }
+    ]
+  }
+]

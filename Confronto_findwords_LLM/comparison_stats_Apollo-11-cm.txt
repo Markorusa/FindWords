@@ -1,0 +1,23 @@
+LLM threshold: 0.9
+System threshold: 0.9
+Total entries: 4914
+Entries with at least one basic emotion (System): 4 (0.08%)
+Entries with at least one basic emotion above threshold (LLM): 952 (19.37%)
+Entries with at least one basic emotion in both System and LLM: 2 (0.04%)
+Entries with at least one common basic emotion in both System and LLM: 2 (0.04%)
+Common basic emotions found in both System and LLM (total: 2):
+  joy: 1
+  anger: 1
+  fear: 0
+  sadness: 0
+  disgust: 0
+  surprise: 0
+  trust: 0
+  anticipation: 0
+Entries with at least one opposite basic emotion in both System and LLM: 0 (0.00%)
+Opposite emotions found by both systems (total: 0):
+  joy-sadness: 0
+  disgust-trust: 0
+  anger-fear: 0
+  anticipation-surprise: 0
+Entries with 'neutral' emotion above threshold (LLM): 123 (2.50%)
